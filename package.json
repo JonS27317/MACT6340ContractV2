@@ -1,0 +1,28 @@
+{
+  "name": "mact6340contractv2",
+  "version": "1.0.0",
+  "description": "This is the code for the Smart Contract, second attempt",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "coverage": "npx hardhat coverage",
+    "deploy": "node ./scripts/deploy.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonS27317/MACT6340ContractV2.git"
+  },
+  "keywords": [],
+  "author": "Jonathan Schroeder",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JonS27317/MACT6340ContractV2/issues"
+  },
+  "homepage": "https://github.com/JonS27317/MACT6340ContractV2#readme",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "dotenv": "^17.4.2",
+    "hardhat": "^3.11.1"
+  }
+}
